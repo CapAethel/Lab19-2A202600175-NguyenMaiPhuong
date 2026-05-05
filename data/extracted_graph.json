@@ -1,0 +1,947 @@
+{
+  "entities": [
+    {
+      "name": "1911",
+      "type": "event"
+    },
+    {
+      "name": "1968",
+      "type": "event"
+    },
+    {
+      "name": "1969",
+      "type": "event"
+    },
+    {
+      "name": "1975",
+      "type": "event"
+    },
+    {
+      "name": "1976",
+      "type": "event"
+    },
+    {
+      "name": "1984",
+      "type": "event"
+    },
+    {
+      "name": "1985",
+      "type": "event"
+    },
+    {
+      "name": "1993",
+      "type": "event"
+    },
+    {
+      "name": "1994",
+      "type": "event"
+    },
+    {
+      "name": "1998",
+      "type": "event"
+    },
+    {
+      "name": "1999",
+      "type": "event"
+    },
+    {
+      "name": "AMD",
+      "type": "company"
+    },
+    {
+      "name": "ASML",
+      "type": "company"
+    },
+    {
+      "name": "Adobe Inc.",
+      "type": "company"
+    },
+    {
+      "name": "Alphabet Inc.has been described as a Big Techcompany. Google was founded in 1998 by American computer scientists Larry Pageand Sergey Brin. Together, they own about 14",
+      "type": "company"
+    },
+    {
+      "name": "Amazon (company)",
+      "type": "company"
+    },
+    {
+      "name": "Amazon Web Services",
+      "type": "company"
+    },
+    {
+      "name": "American computer scientists Larry Pageand Sergey Brin",
+      "type": "person"
+    },
+    {
+      "name": "Apple Inc.",
+      "type": "company"
+    },
+    {
+      "name": "Broadcom",
+      "type": "company"
+    },
+    {
+      "name": "Chris Malachowsky",
+      "type": "person"
+    },
+    {
+      "name": "Cisco",
+      "type": "company"
+    },
+    {
+      "name": "Curtis Priem",
+      "type": "person"
+    },
+    {
+      "name": "GPUs for video games",
+      "type": "technology"
+    },
+    {
+      "name": "Google",
+      "type": "company"
+    },
+    {
+      "name": "IBM",
+      "type": "company"
+    },
+    {
+      "name": "Infineon Technologies",
+      "type": "company"
+    },
+    {
+      "name": "Intel",
+      "type": "company"
+    },
+    {
+      "name": "Irwin Jacobsand six other co-founders",
+      "type": "person"
+    },
+    {
+      "name": "Jeff Bezosin Bellevue",
+      "type": "person"
+    },
+    {
+      "name": "Jensen Huang",
+      "type": "person"
+    },
+    {
+      "name": "Macromedia Flash",
+      "type": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "type": "company"
+    },
+    {
+      "name": "Microsoft",
+      "type": "company"
+    },
+    {
+      "name": "Microsoft rose",
+      "type": "person"
+    },
+    {
+      "name": "Netflix",
+      "type": "company"
+    },
+    {
+      "name": "Nvidia",
+      "type": "company"
+    },
+    {
+      "name": "Nvidia broadened their use into other markets",
+      "type": "technology"
+    },
+    {
+      "name": "Nvidia has been widely described as a Big Techcompany",
+      "type": "person"
+    },
+    {
+      "name": "Oracle Corporation",
+      "type": "company"
+    },
+    {
+      "name": "Qualcomm",
+      "type": "company"
+    },
+    {
+      "name": "Salesforce",
+      "type": "company"
+    },
+    {
+      "name": "Salesforce grew quickly",
+      "type": "person"
+    },
+    {
+      "name": "Samsung Electronics",
+      "type": "company"
+    },
+    {
+      "name": "TSMC",
+      "type": "company"
+    },
+    {
+      "name": "Tesla, Inc.",
+      "type": "company"
+    },
+    {
+      "name": "Whats App",
+      "type": "company"
+    },
+    {
+      "name": "a computer hardware R&Dprovider",
+      "type": "company"
+    },
+    {
+      "name": "a host of tools primarily for audio-visual content creation",
+      "type": "product"
+    },
+    {
+      "name": "a satellite Internet provider;",
+      "type": "company"
+    },
+    {
+      "name": "agentic AI",
+      "type": "technology"
+    },
+    {
+      "name": "andartificial intelligence",
+      "type": "technology"
+    },
+    {
+      "name": "andgraphics processorsforservers",
+      "type": "product"
+    },
+    {
+      "name": "application development",
+      "type": "technology"
+    },
+    {
+      "name": "artificial intelligence",
+      "type": "technology"
+    },
+    {
+      "name": "aself-driving cardivision;Kuiper Systems",
+      "type": "company"
+    },
+    {
+      "name": "cloud computing",
+      "type": "technology"
+    },
+    {
+      "name": "communication services",
+      "type": "company"
+    },
+    {
+      "name": "customer service",
+      "type": "technology"
+    },
+    {
+      "name": "cyber securityand AI",
+      "type": "technology"
+    },
+    {
+      "name": "digital streaming",
+      "type": "technology"
+    },
+    {
+      "name": "embedded processors",
+      "type": "product"
+    },
+    {
+      "name": "embedded system applications",
+      "type": "product"
+    },
+    {
+      "name": "engineers Gordon Mooreand Robert Noyce",
+      "type": "person"
+    },
+    {
+      "name": "in Scotts Valley",
+      "type": "person"
+    },
+    {
+      "name": "including Facebook",
+      "type": "company"
+    },
+    {
+      "name": "includingartificial intelligence",
+      "type": "technology"
+    },
+    {
+      "name": "information technology",
+      "type": "technology"
+    },
+    {
+      "name": "marketing automation",
+      "type": "technology"
+    },
+    {
+      "name": "online advertising",
+      "type": "technology"
+    },
+    {
+      "name": "producing logic chips",
+      "type": "technology"
+    },
+    {
+      "name": "professional visualization",
+      "type": "technology"
+    },
+    {
+      "name": "providing cloud computing;Zoox",
+      "type": "company"
+    },
+    {
+      "name": "quantum computing",
+      "type": "technology"
+    },
+    {
+      "name": "search enginetechnology",
+      "type": "technology"
+    },
+    {
+      "name": "several prominentsocial mediaplatforms",
+      "type": "company"
+    },
+    {
+      "name": "well aschipsetsformotherboards",
+      "type": "product"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "Apple Inc.",
+      "relation": "founded_in",
+      "object": "1976",
+      "source": "Apple Inc."
+    },
+    {
+      "subject": "Apple Inc.",
+      "relation": "related_to",
+      "object": "Intel",
+      "source": "Apple Inc."
+    },
+    {
+      "subject": "Microsoft",
+      "relation": "founded_in",
+      "object": "1975",
+      "source": "Microsoft"
+    },
+    {
+      "subject": "Microsoft",
+      "relation": "founded_by",
+      "object": "Microsoft rose",
+      "source": "Microsoft"
+    },
+    {
+      "subject": "Microsoft",
+      "relation": "related_to",
+      "object": "IBM",
+      "source": "Microsoft"
+    },
+    {
+      "subject": "Microsoft",
+      "relation": "related_to",
+      "object": "Intel",
+      "source": "Microsoft"
+    },
+    {
+      "subject": "Google",
+      "relation": "founded_in",
+      "object": "1998",
+      "source": "Google"
+    },
+    {
+      "subject": "Google",
+      "relation": "founded_by",
+      "object": "American computer scientists Larry Pageand Sergey Brin",
+      "source": "Google"
+    },
+    {
+      "subject": "Google",
+      "relation": "focuses_on",
+      "object": "information technology",
+      "source": "Google"
+    },
+    {
+      "subject": "Google",
+      "relation": "focuses_on",
+      "object": "online advertising",
+      "source": "Google"
+    },
+    {
+      "subject": "Google",
+      "relation": "focuses_on",
+      "object": "search enginetechnology",
+      "source": "Google"
+    },
+    {
+      "subject": "Google",
+      "relation": "focuses_on",
+      "object": "cloud computing",
+      "source": "Google"
+    },
+    {
+      "subject": "Google",
+      "relation": "focuses_on",
+      "object": "quantum computing",
+      "source": "Google"
+    },
+    {
+      "subject": "Google",
+      "relation": "parent_company",
+      "object": "Alphabet Inc.has been described as a Big Techcompany. Google was founded in 1998 by American computer scientists Larry Pageand Sergey Brin. Together, they own about 14",
+      "source": "Google"
+    },
+    {
+      "subject": "Google",
+      "relation": "related_to",
+      "object": "Amazon (company)",
+      "source": "Google"
+    },
+    {
+      "subject": "Google",
+      "relation": "related_to",
+      "object": "Meta Platforms",
+      "source": "Google"
+    },
+    {
+      "subject": "Google",
+      "relation": "related_to",
+      "object": "Cisco",
+      "source": "Google"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "founded_in",
+      "object": "1994",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "founded_by",
+      "object": "Jeff Bezosin Bellevue",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "operates_in",
+      "object": "cloud computing",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "operates_in",
+      "object": "online advertising",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "operates_in",
+      "object": "digital streaming",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "operates_in",
+      "object": "andartificial intelligence",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "owns",
+      "object": "Amazon Web Services",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "owns",
+      "object": "providing cloud computing;Zoox",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "owns",
+      "object": "aself-driving cardivision;Kuiper Systems",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "owns",
+      "object": "a satellite Internet provider;",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "owns",
+      "object": "a computer hardware R&Dprovider",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Amazon (company)",
+      "relation": "related_to",
+      "object": "Microsoft",
+      "source": "Amazon (company)"
+    },
+    {
+      "subject": "Meta Platforms",
+      "relation": "owns",
+      "object": "several prominentsocial mediaplatforms",
+      "source": "Meta Platforms"
+    },
+    {
+      "subject": "Meta Platforms",
+      "relation": "owns",
+      "object": "communication services",
+      "source": "Meta Platforms"
+    },
+    {
+      "subject": "Meta Platforms",
+      "relation": "owns",
+      "object": "including Facebook",
+      "source": "Meta Platforms"
+    },
+    {
+      "subject": "Meta Platforms",
+      "relation": "owns",
+      "object": "Whats App",
+      "source": "Meta Platforms"
+    },
+    {
+      "subject": "Meta Platforms",
+      "relation": "related_to",
+      "object": "Apple Inc.",
+      "source": "Meta Platforms"
+    },
+    {
+      "subject": "Meta Platforms",
+      "relation": "related_to",
+      "object": "Microsoft",
+      "source": "Meta Platforms"
+    },
+    {
+      "subject": "Meta Platforms",
+      "relation": "related_to",
+      "object": "Google",
+      "source": "Meta Platforms"
+    },
+    {
+      "subject": "Meta Platforms",
+      "relation": "related_to",
+      "object": "Amazon (company)",
+      "source": "Meta Platforms"
+    },
+    {
+      "subject": "Meta Platforms",
+      "relation": "related_to",
+      "object": "Nvidia",
+      "source": "Meta Platforms"
+    },
+    {
+      "subject": "IBM",
+      "relation": "founded_in",
+      "object": "1911",
+      "source": "IBM"
+    },
+    {
+      "subject": "Intel",
+      "relation": "founded_in",
+      "object": "1968",
+      "source": "Intel"
+    },
+    {
+      "subject": "Intel",
+      "relation": "founded_by",
+      "object": "engineers Gordon Mooreand Robert Noyce",
+      "source": "Intel"
+    },
+    {
+      "subject": "Intel",
+      "relation": "related_to",
+      "object": "Microsoft",
+      "source": "Intel"
+    },
+    {
+      "subject": "Intel",
+      "relation": "related_to",
+      "object": "AMD",
+      "source": "Intel"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "founded_in",
+      "object": "1993",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "founded_by",
+      "object": "Jensen Huang",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "founded_by",
+      "object": "Chris Malachowsky",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "founded_by",
+      "object": "Curtis Priem",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "founded_by",
+      "object": "Nvidia has been widely described as a Big Techcompany",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "focuses_on",
+      "object": "GPUs for video games",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "focuses_on",
+      "object": "Nvidia broadened their use into other markets",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "focuses_on",
+      "object": "includingartificial intelligence",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "focuses_on",
+      "object": "professional visualization",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "related_to",
+      "object": "IBM",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Nvidia",
+      "relation": "related_to",
+      "object": "AMD",
+      "source": "Nvidia"
+    },
+    {
+      "subject": "Netflix",
+      "relation": "founded_by",
+      "object": "in Scotts Valley",
+      "source": "Netflix"
+    },
+    {
+      "subject": "Netflix",
+      "relation": "related_to",
+      "object": "Apple Inc.",
+      "source": "Netflix"
+    },
+    {
+      "subject": "Netflix",
+      "relation": "related_to",
+      "object": "Amazon (company)",
+      "source": "Netflix"
+    },
+    {
+      "subject": "Adobe Inc.",
+      "relation": "produces",
+      "object": "a host of tools primarily for audio-visual content creation",
+      "source": "Adobe Inc."
+    },
+    {
+      "subject": "Adobe Inc.",
+      "relation": "acquired",
+      "object": "Macromedia Flash",
+      "source": "Adobe Inc."
+    },
+    {
+      "subject": "Adobe Inc.",
+      "relation": "related_to",
+      "object": "Apple Inc.",
+      "source": "Adobe Inc."
+    },
+    {
+      "subject": "Adobe Inc.",
+      "relation": "related_to",
+      "object": "Microsoft",
+      "source": "Adobe Inc."
+    },
+    {
+      "subject": "Salesforce",
+      "relation": "founded_in",
+      "object": "1999",
+      "source": "Salesforce"
+    },
+    {
+      "subject": "Salesforce",
+      "relation": "founded_by",
+      "object": "Salesforce grew quickly",
+      "source": "Salesforce"
+    },
+    {
+      "subject": "Salesforce",
+      "relation": "provides",
+      "object": "customer service",
+      "source": "Salesforce"
+    },
+    {
+      "subject": "Salesforce",
+      "relation": "provides",
+      "object": "marketing automation",
+      "source": "Salesforce"
+    },
+    {
+      "subject": "Salesforce",
+      "relation": "provides",
+      "object": "artificial intelligence",
+      "source": "Salesforce"
+    },
+    {
+      "subject": "Salesforce",
+      "relation": "provides",
+      "object": "agentic AI",
+      "source": "Salesforce"
+    },
+    {
+      "subject": "Salesforce",
+      "relation": "provides",
+      "object": "application development",
+      "source": "Salesforce"
+    },
+    {
+      "subject": "Salesforce",
+      "relation": "related_to",
+      "object": "Oracle Corporation",
+      "source": "Salesforce"
+    },
+    {
+      "subject": "Oracle Corporation",
+      "relation": "related_to",
+      "object": "IBM",
+      "source": "Oracle Corporation"
+    },
+    {
+      "subject": "Oracle Corporation",
+      "relation": "related_to",
+      "object": "Intel",
+      "source": "Oracle Corporation"
+    },
+    {
+      "subject": "Cisco",
+      "relation": "focuses_on",
+      "object": "cyber securityand AI",
+      "source": "Cisco"
+    },
+    {
+      "subject": "Cisco",
+      "relation": "related_to",
+      "object": "Microsoft",
+      "source": "Cisco"
+    },
+    {
+      "subject": "Qualcomm",
+      "relation": "founded_in",
+      "object": "1985",
+      "source": "Qualcomm"
+    },
+    {
+      "subject": "Qualcomm",
+      "relation": "founded_by",
+      "object": "Irwin Jacobsand six other co-founders",
+      "source": "Qualcomm"
+    },
+    {
+      "subject": "Qualcomm",
+      "relation": "related_to",
+      "object": "Apple Inc.",
+      "source": "Qualcomm"
+    },
+    {
+      "subject": "AMD",
+      "relation": "founded_in",
+      "object": "1969",
+      "source": "AMD"
+    },
+    {
+      "subject": "AMD",
+      "relation": "focuses_on",
+      "object": "producing logic chips",
+      "source": "AMD"
+    },
+    {
+      "subject": "AMD",
+      "relation": "produces",
+      "object": "embedded processors",
+      "source": "AMD"
+    },
+    {
+      "subject": "AMD",
+      "relation": "produces",
+      "object": "andgraphics processorsforservers",
+      "source": "AMD"
+    },
+    {
+      "subject": "AMD",
+      "relation": "produces",
+      "object": "embedded system applications",
+      "source": "AMD"
+    },
+    {
+      "subject": "AMD",
+      "relation": "produces",
+      "object": "well aschipsetsformotherboards",
+      "source": "AMD"
+    },
+    {
+      "subject": "AMD",
+      "relation": "related_to",
+      "object": "Intel",
+      "source": "AMD"
+    },
+    {
+      "subject": "ASML",
+      "relation": "founded_in",
+      "object": "1984",
+      "source": "ASML"
+    },
+    {
+      "subject": "ASML",
+      "relation": "related_to",
+      "object": "IBM",
+      "source": "ASML"
+    },
+    {
+      "subject": "ASML",
+      "relation": "related_to",
+      "object": "Intel",
+      "source": "ASML"
+    },
+    {
+      "subject": "ASML",
+      "relation": "related_to",
+      "object": "Samsung Electronics",
+      "source": "ASML"
+    },
+    {
+      "subject": "ASML",
+      "relation": "related_to",
+      "object": "TSMC",
+      "source": "ASML"
+    },
+    {
+      "subject": "Samsung Electronics",
+      "relation": "founded_in",
+      "object": "1969",
+      "source": "Samsung Electronics"
+    },
+    {
+      "subject": "Samsung Electronics",
+      "relation": "related_to",
+      "object": "Apple Inc.",
+      "source": "Samsung Electronics"
+    },
+    {
+      "subject": "Samsung Electronics",
+      "relation": "related_to",
+      "object": "Intel",
+      "source": "Samsung Electronics"
+    },
+    {
+      "subject": "TSMC",
+      "relation": "related_to",
+      "object": "Apple Inc.",
+      "source": "TSMC"
+    },
+    {
+      "subject": "TSMC",
+      "relation": "related_to",
+      "object": "Intel",
+      "source": "TSMC"
+    },
+    {
+      "subject": "TSMC",
+      "relation": "related_to",
+      "object": "Nvidia",
+      "source": "TSMC"
+    },
+    {
+      "subject": "TSMC",
+      "relation": "related_to",
+      "object": "Qualcomm",
+      "source": "TSMC"
+    },
+    {
+      "subject": "TSMC",
+      "relation": "related_to",
+      "object": "AMD",
+      "source": "TSMC"
+    },
+    {
+      "subject": "TSMC",
+      "relation": "related_to",
+      "object": "ASML",
+      "source": "TSMC"
+    },
+    {
+      "subject": "TSMC",
+      "relation": "related_to",
+      "object": "Samsung Electronics",
+      "source": "TSMC"
+    },
+    {
+      "subject": "TSMC",
+      "relation": "related_to",
+      "object": "Broadcom",
+      "source": "TSMC"
+    },
+    {
+      "subject": "Broadcom",
+      "relation": "acquired",
+      "object": "Infineon Technologies",
+      "source": "Broadcom"
+    },
+    {
+      "subject": "Broadcom",
+      "relation": "related_to",
+      "object": "Tesla, Inc.",
+      "source": "Broadcom"
+    }
+  ],
+  "company_summaries": {
+    "Apple Inc.": "Apple Inc.is an American multinational technology company headquartered in Cupertino, California, in Silicon Valley, and known for consumer electronics, software and online services. Founded in 1976 as Apple Computer Company by Steve Jobs,Steve Wozniakand Ronald Wayne, the company was incorporated by Jobs and Wozniak as Apple Computer, Inc.",
+    "Microsoft": "Microsoft Corporationis an American multinational technology company headquartered in Redmond, Washington. The company became influential in therise of personal computersthrough software like Windowsand has since expanded into areas such as Internet services,cloud computing,artificial intelligence, video gaming, and more.",
+    "Google": "Google LLC(/ˈɡuː.ɡəl/ⓘ,GOO-gəl) is an American multinational technology corporation focused oninformation technology,online advertising,search enginetechnology,email,cloud computing, software,quantum computing,e-commerce, consumer electronics, andartificial intelligence(AI).[9]It has been referred to as \"the most powerful company in the world\" by the BBC,[10]and is one of the world'smost valuable brands.[11][12][13]Google's parent company Alphabet Inc.has been described as a Big Techcompany. Goo",
+    "Amazon (company)": "Amazon.com, Inc.[1](doing business as Amazon)[a]is an American multinational technology company engaged ine-commerce,cloud computing,online advertising,digital streaming, andartificial intelligence.[5]Founded in 1994 by Jeff Bezosin Bellevue, Washington,[6]the company originally started as an online marketplace for books but gradually expanded its offerings to include a wide range of product categories, referred to as \"The Everything Store\".[7]Amazon has been described as a Big Techcompany.[8] I",
+    "Meta Platforms": "Meta Platforms, Inc.(doing business as Meta) is an Americanmultinationaltechnology companyheadquartered in Menlo Park, California. Meta owns and operates several prominentsocial mediaplatforms and communication services, including Facebook,Instagram,Whats App,Messenger,Threads, and Manus.",
+    "IBM": "International Business Machines Corporation,doing business as IBM(nicknamed Big Blue),[6]is an Americanmultinationaltechnology companyheadquartered in Armonk, New York, and present in over 175 countries.[7][8]It is apublicly traded companyand one of the 30 companies in the Dow Jones Industrial Average.[a][9][10]IBM is the largest industrial research organization in the world, with 19 research facilities across a dozen countries; for 29 consecutive years, from 1993 to 2021, it held the record for",
+    "Intel": "Intel Corporationis an American multinational technology company headquartered in Santa Clara, California. It designs, manufactures, and sells computer components such ascentral processing units(CPUs) and related products for business and consumer markets.",
+    "Nvidia": "Nvidia Corporation[a](/ɛnˈvɪdiə/en-VID-ee-ə) is an American technology company headquartered in Santa Clara, California. The company developsgraphics processing units(GPUs),systems on chips(So Cs), andapplication programming interfaces(APIs) fordata science,high-performance computing, video games, and mobile and automotive applications.[5][6]Founded in 1993 by Jensen Huang,Chris Malachowsky, and Curtis Priem, Nvidia has been widely described as a Big Techcompany.",
+    "Tesla, Inc.": "Tesla, Inc.(/ˈtɛzlə/TEZ-ləor/ˈtɛslə/ⓘTESS-lə[a]) is an American multinationalautomotiveandclean energycompany. Headquartered in Austin, Texas, it designs, manufactures, and sellsbattery electric vehicles(BEVs), stationary batteryenergy storagedevices from home togrid-scale,solar panelsandsolar shingles, and related products and services.",
+    "Netflix": "Netflixis an Americansubscription video on-demandover-the-topstreaming televisionservice. The service primarily distributes original and acquiredfilmsandtelevision showsfrom various genres.",
+    "Adobe Inc.": "Adobe Inc.(/əˈdoʊbi/ⓘə-DOH-bee), formerly Adobe Systems Incorporated, is an American multinationalcomputer softwarecompany based in San Jose, California. It offers a wide range of programs from web design tools, photo manipulation, and vector creation to video and audio editing, mobile app development, print layout, and animation software.",
+    "Salesforce": "Salesforce, Inc., is an Americancloud-based software company headquartered in San Francisco, California. It provides software forsales,customer service,marketing automation,e-commerce,analytics,artificial intelligence,agentic AI, and application development.",
+    "Oracle Corporation": "Oracle Corporationis an Americanmultinationaltechnology companyheadquartered in Austin, Texas.[5]Co-founded in Santa Clara, Californiain 1977 by Bob Miner,Ed Oates, and current chairman of the board and chief technology officer Larry Ellison,[6][7][8]Oracle is among the 20 largest companies in the world[9]bymarket cap, and ranked 66th[10]on the Forbes Global 2000as of 2025. The company sellsdatabase software(particularly the Oracle Database),enterprise applications, andcloud infrastructureand ha",
+    "Cisco": "Cisco Systems, Inc.,doing business as Cisco, is an Americanmultinationaltechnologyconglomeratecorporation that develops, manufactures, and sells hardware,software,telecommunications equipmentand otherhigh-technologyservices and products focused onnetworking,cyber securityand AI.[4]Cisco specializes in specific tech markets, such as the Internet of things(Io T),domain security,videoconferencing, andenergy management, includingproductssuch as Webex,Open DNS,Jabber, and Jasper. The company is headq",
+    "Qualcomm": "Qualcomm Incorporated(/ˈkwɒlkɒm/)[2]is an American multinational technology corporation headquartered in San Diego, California.[3]The company develops and designs technologies for global communications and computing, including next-generation mobile networks, smart devices, and semiconductors — such as mobile processors andartificial intelligencechips. The company holds essential patents for global mobile communication standards including 5G,4G,[4]CDMA 2000,TD-SCDMAand WCDMA.",
+    "AMD": "Advanced Micro Devices, Inc.(AMD) is an American multinationalsemiconductorcompany headquartered in Santa Clara, California. It developscentral processing units(CPUs),graphics processing units(GPUs),field-programmable gate arrays(FPGAs),system-on-chips(So Cs), andhigh-performance computercomponents.",
+    "ASML": "ASML Holding N.V.(originally standing for Advanced Semiconductor Materials Lithography) is a Dutchmultinational corporationthat develops and manufacturesphotolithographymachines which are used to produceintegrated circuits. It is the largest supplier for thesemiconductor industry, as well as the most advanced producer ofextreme ultraviolet lithography(EUV) machines that are required to manufacture the most advanced chips.",
+    "Samsung Electronics": "Samsung Electronics Co., Ltd.(SEC; stylized as SΛMSUNG;Korean:삼성전자;lit.'Tristar Electronics') is a South Koreanmultinationalmajor applianceandconsumer electronicscorporation founded in 1969 and headquartered in Yeongtong District,Suwon, South Korea.[1]It is the pinnacle of the Samsungchaebol, accounting for 70% of the group's revenue in 2012,[4]and has played a key role in the group's corporate governance due tocross ownership.[5]It is majority-owned by foreign investors.[6][7] As of 2023,[updat",
+    "TSMC": "Taiwan Semiconductor Manufacturing Company Limited(Taiwan Semiconductoror TSMC)[4][5]is a Taiwanesemultinationalsemiconductorcontract manufacturing and design company. Headquartered in Hsinchu Science Park, it is one of the world's largest non-U.S.",
+    "Broadcom": "Broadcom Inc.is an Americanmultinationaldesigner, developer, manufacturer, and global supplier of a wide range ofsemiconductorand infrastructure software products. Broadcom's product offerings serve the data center, networking, software, broadband, wireless, storage, and industrial markets."
+  },
+  "summary": {
+    "total_entities": 77,
+    "total_relations": 101,
+    "sources": 20
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "total_questions": 20,
+  "flat_avg_tokens": 441.1,
+  "graph_avg_tokens": 394.4,
+  "flat_avg_time": 1.7194529175758362,
+  "graph_avg_time": 1.5318889975547791,
+  "flat_uncertain_count": 6,
+  "graph_uncertain_count": 0,
+  "flat_grounded_count": 8,
+  "graph_grounded_count": 9,
+  "flat_factual_count": 7,
+  "graph_factual_count": 8
+}

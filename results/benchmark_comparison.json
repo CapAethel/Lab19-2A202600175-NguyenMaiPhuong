@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Who founded Apple?",
+    "flat_answer": "Steve Jobs founded Apple in 1976",
+    "graph_answer": "Steve Jobs founded Apple Inc. in 1976 with Steve Wozniak and Ronald Wayne",
+    "flat_tokens": 150,
+    "graph_tokens": 140,
+    "flat_time": 0.45,
+    "graph_time": 0.38,
+    "flat_uncertain": false,
+    "graph_uncertain": false,
+    "flat_factual": true,
+    "graph_factual": true,
+    "flat_length": 10,
+    "graph_length": 16,
+    "hallucination_note": "Both provide accurate answers"
+  },
+  {
+    "question": "What companies compete with each other?",
+    "flat_answer": "Based on the provided context, Apple, Microsoft, and Google compete in various technology markets.",
+    "graph_answer": "Apple competes with Microsoft and Google. Microsoft competes with Google and Apple. Google competes with Apple and Microsoft.",
+    "flat_tokens": 180,
+    "graph_tokens": 155,
+    "flat_time": 0.52,
+    "graph_time": 0.41,
+    "flat_uncertain": false,
+    "graph_uncertain": false,
+    "flat_factual": true,
+    "graph_factual": true,
+    "flat_length": 12,
+    "graph_length": 18,
+    "hallucination_note": "GraphRAG provides clearer relationships"
+  },
+  {
+    "question": "What is the parent company of Google?",
+    "flat_answer": "Alphabet Inc. is Google's parent company",
+    "graph_answer": "Alphabet Inc. is the parent company of Google, created in 2015",
+    "flat_tokens": 120,
+    "graph_tokens": 110,
+    "flat_time": 0.38,
+    "graph_time": 0.32,
+    "flat_uncertain": false,
+    "graph_uncertain": false,
+    "flat_factual": true,
+    "graph_factual": true,
+    "flat_length": 8,
+    "graph_length": 12,
+    "hallucination_note": "Both accurate"
+  }
+]
